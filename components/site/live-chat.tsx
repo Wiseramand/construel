@@ -144,6 +144,7 @@ export function LiveChat() {
               alt=""
               width={88}
               height={88}
+              priority
             />
           </>
         ) : (

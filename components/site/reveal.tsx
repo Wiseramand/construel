@@ -19,7 +19,7 @@ export function Reveal({ children, className, delay = 0, direction = 'up' }: Rev
       className={className}
       initial={prefersReducedMotion ? false : { opacity: 0, ...offsets[direction] }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, amount: 0.18 }}
+      viewport={{ once: true, amount: 0.08 }}
       transition={{ duration: prefersReducedMotion ? 0 : 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}

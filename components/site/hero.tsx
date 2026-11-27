@@ -24,11 +24,13 @@ export function Hero() {
       </div>
       <div className="hero-overlay" aria-hidden="true" />
       <div className="hero-grid-texture" aria-hidden="true" />
-      <div className="hero-light-trail hero-light-trail-one" aria-hidden="true" />
-      <div className="hero-light-trail hero-light-trail-two" aria-hidden="true" />
-      <div className="hero-light-arc hero-light-arc-one" aria-hidden="true" />
-      <div className="hero-light-arc hero-light-arc-two" aria-hidden="true" />
-      <div className="hero-light-glow" aria-hidden="true" />
+      <div className="hero-effects" aria-hidden="true">
+        <div className="hero-light-trail hero-light-trail-one" />
+        <div className="hero-light-trail hero-light-trail-two" />
+        <div className="hero-light-arc hero-light-arc-one" />
+        <div className="hero-light-arc hero-light-arc-two" />
+        <div className="hero-light-glow" />
+      </div>
 
       <div className="hero-content site-container">
         <Reveal className="hero-copy">
